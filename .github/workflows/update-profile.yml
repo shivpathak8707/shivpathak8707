@@ -1,0 +1,56 @@
+
+name: Update GitHub Profile
+
+on:
+  schedule:
+    - cron: "43 */6 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-github-profile
+  cancel-in-progress: false
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate iOS Development Card
+        run: python scripts/ios_card.py
+
+      - name: Update Featured Projects
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_projects.py
+
+      - name: Commit Updated Profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md ios-development.svg
+
+          if git diff --cached --quiet; then
+            echo "No changes detected"
+          else
+            git commit -m "Automatically update GitHub profile"
+
+            for attempt in 1 2 3; do
+              git pull --rebase && git push && exit 0
+              sleep 5
+            done
+
+            exit 1
+          fi
