@@ -93,26 +93,6 @@ Software Engineer • iOS Developer • MERN Stack Developer
 
 
 
-## 🚧 Currently Building
-
-### 📱 Clubify — iOS Startup
-
-Building a nightlife discovery and club management platform designed to simplify venue discovery, reservations, and booking management.
-
-Focused on creating a seamless native iOS experience for customers and club owners, bringing nightlife discovery and business management together.
-
-**Tech:** `Swift` `SwiftUI` `Xcode` `Figma`
-
-### 🤖 AI Academic Copilot
-
-Building an AI-powered academic productivity platform that helps students transform PDFs and presentations into structured notes, summaries, and organized study resources.
-
-Focused on simplifying learning through intelligent content processing, progress tracking, and a centralized academic knowledge hub.
-
-**Tech:** `MERN Stack` `AI Integration` `REST APIs`
-
-
-
 ## 💻 Coding Profiles
 
 <p align="center">
@@ -133,6 +113,26 @@ Focused on simplifying learning through intelligent content processing, progress
     <img src="./leetcode-stats.svg" alt="LeetCode Statistics" width="650" />
   </a>
 </p>
+
+
+
+## 🚧 Currently Building
+
+### 📱 Clubify — iOS Startup
+
+Building a nightlife discovery and club management platform designed to simplify venue discovery, reservations, and booking management.
+
+Focused on creating a seamless native iOS experience for customers and club owners, bringing nightlife discovery and business management together.
+
+**Tech:** `Swift` `SwiftUI` `Xcode` `Figma`
+
+### 🤖 AI Academic Copilot
+
+Building an AI-powered academic productivity platform that helps students transform PDFs and presentations into structured notes, summaries, and organized study resources.
+
+Focused on simplifying learning through intelligent content processing, progress tracking, and a centralized academic knowledge hub.
+
+**Tech:** `MERN Stack` `AI Integration` `REST APIs`
 
 
 
