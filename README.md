@@ -15,6 +15,23 @@ Software Engineer • iOS Developer • MERN Stack Developer
 
 ---
 
+
+## 🚀 About Me
+
+🎓 3rd Year B.Tech Computer Science Engineering Student
+
+📍 Based in Delhi, India
+
+📱 Actively building native iOS applications using Swift and SwiftUI
+
+💻 Strong in MERN Stack and full-stack web development
+
+🎨 Passionate about building intuitive user interfaces and seamless user experiences
+
+🎯 Interested in Software Engineering, Product Development, and building real-world applications
+
+🤝 Open to internships, freelance projects, collaborations, and full-time opportunities
+
 ## 🌐 Connect With Me
 
 <p align="center">
@@ -33,23 +50,6 @@ Software Engineer • iOS Developer • MERN Stack Developer
   <i>Feel free to reach out for collaborations, internships, startup discussions, or exciting opportunities.</i>
 </p>
 
----
-
-## 🚀 About Me
-
-🎓 3rd Year B.Tech Computer Science Engineering Student
-
-📍 Based in Delhi, India
-
-📱 Actively building native iOS applications using Swift and SwiftUI
-
-💻 Strong in MERN Stack and full-stack web development
-
-🎨 Passionate about building intuitive user interfaces and seamless user experiences
-
-🎯 Interested in Software Engineering, Product Development, and building real-world applications
-
-🤝 Open to internships, freelance projects, collaborations, and full-time opportunities
 
 ---
 
