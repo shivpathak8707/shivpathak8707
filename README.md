@@ -51,7 +51,7 @@ Software Engineer • iOS Developer • MERN Stack Developer
 </p>
 
 
----
+
 
 ## 🛠 Tech Stack
 
@@ -97,7 +97,7 @@ Software Engineer • iOS Developer • MERN Stack Developer
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
----
+
 
 ## 🚧 Currently Building
 
@@ -117,7 +117,7 @@ Focused on simplifying learning through intelligent content processing, progress
 
 **Tech:** `MERN Stack` `AI Integration` `REST APIs`
 
----
+
 
 ## 💻 Coding Profiles
 
@@ -130,7 +130,7 @@ Focused on simplifying learning through intelligent content processing, progress
   </a>
 </p>
 
----
+
 
 ## 📊 LeetCode Statistics
 
@@ -140,7 +140,7 @@ Focused on simplifying learning through intelligent content processing, progress
   </a>
 </p>
 
----
+
 
 ## 📌 Featured Projects
 
