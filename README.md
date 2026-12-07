@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Shivnandan Pathak</h1>
 
 <h3 align="center">
-Software Engineer • MERN Developer • Cloud & AI Enthusiast • Startup Builder
+Software Engineer • IOS Developer • MERN Developer • Startup Builder
 </h3>
 
 <p align="center">
@@ -21,15 +21,13 @@ Software Engineer • MERN Developer • Cloud & AI Enthusiast • Startup Build
 
 📍 Based in Delhi, India
 
-💻 Passionate about building scalable applications and solving real-world problems
+📱 Actively building iOS apps with Swift and SwiftUI
 
-☁️ Exploring Cloud Computing, Artificial Intelligence, and Modern Web Technologies
+💻 Strong in MERN Stack and full-stack web development
 
-📱 Currently learning MERN Stack and exploring iOS Development
+🎯 Interested in Software Engineering, Product Development, and building real-world apps
 
-🚀 Interested in Software Engineering, Product Development, Startups, and Emerging Technologies
-
-🤝 Open to Software Engineering Internships, Freelance Projects, Startup Collaborations, and Full-Time Opportunities
+🤝 Open to internships, freelance projects, and full-time opportunities
 
 ---
 
