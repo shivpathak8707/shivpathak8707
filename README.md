@@ -140,7 +140,17 @@ Focused on simplifying learning through intelligent content processing, progress
 
 <!-- PROJECTS:START -->
 
-Projects will appear here automatically.
+### 🤖 [UrbanEye AI](https://github.com/shivpathak8707/UrbanEye-AI)
+
+A software development project. Explore the repository for more details.
+
+**Technologies:** TypeScript • Python • CSS • JavaScript • Dockerfile
+
+### 🐍 [advanced scientific calculator](https://github.com/shivpathak8707/advanced-scientific-calculator)
+
+Advanced Scientific Calculator built with Python and Tkinter featuring graph plotting, polynomial solver, memory functions, scientific operations, themes, history management, and equation solving.
+
+**Technologies:** Python
 
 <!-- PROJECTS:END -->
 
