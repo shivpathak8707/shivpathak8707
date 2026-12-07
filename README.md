@@ -46,12 +46,6 @@ Software Engineer • iOS Developer • MERN Stack Developer
   </a>
 </p>
 
-<p align="center">
-  <i>Feel free to reach out for collaborations, internships, startup discussions, or exciting opportunities.</i>
-</p>
-
-
-
 
 ## 🛠 Tech Stack
 
