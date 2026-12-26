@@ -26,8 +26,8 @@
           rx="12" fill="#111111" stroke="#333333"/>
 
     <g font-size="38" font-weight="bold" fill="#FFFFFF">
-      <text x="167" y="115">320</text>
-      <text x="482" y="115">206</text>
+      <text x="167" y="115">322</text>
+      <text x="482" y="115">207</text>
       <text x="167" y="247">11</text>
       <text x="482" y="247">1752</text>
     </g>
